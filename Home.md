@@ -12,5 +12,5 @@ image[1],Robot musician
 |2|SERVO MOTOR|8|
 
 
-![](IMG-20181004-WA0001.jpg)
+
 image[2],Time Table
